@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniConnect | Feed</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <h2 style="color: var(--primary);">MiniConnect</h2>
+        </div>
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Search people...">
+            <div id="search-results" class="search-dropdown hidden"></div>
+        </div>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="profile.html" id="nav-profile" class="hidden">Profile</a>
+            <a href="login.html" id="nav-login">Login</a>
+            <a href="register.html" id="nav-register">Register</a>
+            <a href="#" id="nav-logout" class="hidden">Logout</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="feed-header">
+            <h3>Feed</h3>
+            <div class="feed-toggle hidden" id="feed-toggle-container">
+                <button id="toggle-global" class="toggle-btn active">Global</button>
+                <button id="toggle-following" class="toggle-btn">Following</button>
+                <button id="toggle-saved" class="toggle-btn">Saved</button>
+            </div>
+        </div>
+
+        <div id="post-creation-area" class="post-form hidden">
+            <textarea id="post-content" placeholder="What's on your mind?" rows="3"></textarea>
+            <button id="submit-post">Post</button>
+        </div>
+
+        <div id="posts-feed">
+            <!-- Posts will be loaded here -->
+            <p style="text-align: center; color: var(--text-muted);">Loading feed...</p>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

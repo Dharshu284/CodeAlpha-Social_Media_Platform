@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniConnect | Profile</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <h2 style="color: var(--primary); cursor: pointer;" onclick="location.href='index.html'">MiniConnect</h2>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="profile.html" class="active" id="nav-profile">Profile</a>
+            <a href="#" id="nav-logout">Logout</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="profile-header">
+            <img src="https://via.placeholder.com/120" alt="Avatar" class="avatar profile-avatar" id="profile-pic">
+            <div class="profile-info">
+                <h1 id="profile-username">Username</h1>
+                <p id="profile-bio" style="color: var(--text-muted);">This is the user bio.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-value" id="follower-count">0</span>
+                        <span class="stat-label">Followers</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="following-count">0</span>
+                        <span class="stat-label">Following</span>
+                    </div>
+                </div>
+                <button id="follow-btn" style="margin-top: 1.5rem;">Follow</button>
+                <button id="edit-profile-btn" class="hidden"
+                    style="margin-top: 1.5rem; background: var(--text-muted);">Edit Profile</button>
+
+                <div id="edit-profile-form" class="hidden"
+                    style="margin-top: 1.5rem; background: var(--bg-color); padding: 1rem; border-radius: 8px;">
+                    <div class="form-group">
+                        <label>Bio</label>
+                        <textarea id="edit-bio" rows="2"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Profile Picture URL</label>
+                        <input type="text" id="edit-pic">
+                    </div>
+                    <div style="display: flex; gap: 0.5rem;">
+                        <button id="save-profile">Save</button>
+                        <button id="cancel-edit" style="background: var(--danger);">Cancel</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="user-posts">
+            <!-- User posts will be loaded here -->
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
